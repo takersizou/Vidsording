@@ -1,4 +1,4 @@
-# dotrec
+# Vidsording
 
 ## Instalación ffmpeg
 
@@ -33,3 +33,7 @@ Mediante el comando `pactl list short sources` copiar y pegar las distintas fuen
 `ffmpeg -list_devices true -f dshow -i dummy`
 
 > En el caso de Windows si se esta usando con VB-CABLE solo se tiene que agregar al archivo .sourcesdotrec.txt la fuente del mic (dicho archivo .sourcesdotrec.txt esta en raíz)
+
+
+
+> You can check out the original project on [dotrec](https://github.com/takersizou/leiscripts/tree/main/scripts/dotrec)
