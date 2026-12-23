@@ -1,0 +1,7 @@
+videosize=
+fps=
+display=
+coordenadas=
+volmic=
+volsystem=
+videoformat=

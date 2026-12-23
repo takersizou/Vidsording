@@ -1,0 +1,19 @@
+[soundcard]
+## linux
+audiosource=
+micsource=
+
+## windows
+audioSistemaWin=CABLE Output (VB-Audio Virtual Cable)
+audioMicWin=
+displayWin=desktop
+
+[headset]
+##audiosource=
+##micsource=
+
+[custom]
+##audiosource=
+##micsource=
+
+display=
