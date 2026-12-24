@@ -1,46 +1,11 @@
 #!/bin/bash
-
 clear
-
-echo "dotREC ◉"
-echo "1) Grabar pantalla con Audio interno con Mic"
-echo "2) Grabar pantalla con Audio interno con Mic + Controles Avanzados de Audio"
-echo "3) Grabar pantalla con Audio interno con Mic + Controles Avanzados de Audio + Escalado a 1920x1080 (1080p)"
-echo "4) Grabar Webcam sin Audio interno sin Mic"
-echo "5) default"
-echo "6) Grabar pantalla con Audio Interno con Mic + Controles Avanzados de Audio para Videojuegos Pesados en Pc Recursos Bajos/Medios"
-echo "7) Grabar pantalla con Audio Interno con Mic + Controles Avanzados de Audio, con el Mic en un archivo de audio (.wav) separado del video"
-echo "8) Stream to YouTube Live (Advanced Controls)"
-
-read -p "¿Con qué opción deseas comenzar dotREC?: " opcion
-
-case $opcion in
-    1)
-        "$HOME/./dotrecscripts/dotrecpantallaconaudiointernoconmic.sh"
-        ;;
-    2)
-        "$HOME/./dotrecscripts/dotreccontrolesavanzados.sh"
-        ;;
-    3)
-        "$HOME/./dotrecscripts/dotreccontrolesavanzadosescalado.sh"
-        ;;
-    4)
-        "$HOME/./dotrecscripts/dotrecwebcam.sh"
-        ;;
-    5)
-        "$HOME/./dotrecscripts/dotrecdefault.sh"
-        ;;
-    6)
-        "$HOME/./dotrecscripts/dotreccontrolesavanzadosBasicoVideojuegos.sh"
-	;;
-    7)
-        "$HOME/./dotrecscripts/dotreccontrolesavanzadosSeparado.sh"
-	;;
-    8)
-        "$HOME/dotrecscripts/dotrecstreamyoutube.sh"
-        ;;
-    *)
-        echo "Opción inválida"
-        exit 1
-        ;;
+echo 'dotREC ◉'
+echo '1) Local Screen Recording (Advanced Controls)'
+echo '8) YouTube Live Streaming (Advanced Controls)'
+read -r -p 'Choose an option: ' opcion
+case "$opcion" in
+ 1) "$HOME/dotrecscripts/dotreclocal.sh" ;;
+ 2) "$HOME/dotrecscripts/dotrecstreamyoutube.sh" ;;
+ *) echo 'Invalid option'; exit 1 ;;
 esac
