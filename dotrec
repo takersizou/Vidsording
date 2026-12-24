@@ -2,10 +2,12 @@
 clear
 echo 'dotREC ◉'
 echo '1) Local Screen Recording (Advanced Controls)'
-echo '8) YouTube Live Streaming (Advanced Controls)'
+echo '2) YouTube Live Streaming (Advanced Controls)'
+echo "3) Twitch Live Streaming (Advanced Controls)"
 read -r -p 'Choose an option: ' opcion
 case "$opcion" in
  1) "$HOME/dotrecscripts/dotreclocal.sh" ;;
  2) "$HOME/dotrecscripts/dotrecstreamyoutube.sh" ;;
+ 3) "$HOME/dotrecscripts/dotrecstreamtwitch.sh" ;;
  *) echo 'Invalid option'; exit 1 ;;
 esac
